@@ -5,13 +5,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # Einars Sprugis <einars8@gmail.com>, 2009, 2012.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kblocks\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:49+0000\n"
-"PO-Revision-Date: 2024-09-24 17:01+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -35,7 +36,7 @@ msgstr "viesturs.zarins@mii.lu.lv, toms.trasuns@posteo.net"
 #: config/kblocks.kcfg:9
 #, kde-format
 msgid "The graphical theme to be used."
-msgstr "Izmantojamais grafiskais motīvs"
+msgstr "Izmantojamais grafiskais motīvs."
 
 #. i18n: ectx: label, entry (Sounds), group (Preferences)
 #: config/kblocks.kcfg:14
@@ -51,7 +52,7 @@ msgstr "Rezultātu saraksts: 0 - 0 - 0 - 0 - 0 - 0 - 0 - 0"
 #: KBlocksDisplay.cpp:120
 #, kde-format
 msgid "Score List : %1 - %2 - %3 - %4 - %5 - %6 - %7 - %8"
-msgstr "Rezultātu saraksts : %1 - %2 - %3 - %4 - %5 - %6 - %7 - %8"
+msgstr "Rezultātu saraksts: %1 - %2 - %3 - %4 - %5 - %6 - %7 - %8"
 
 #: KBlocksKeyboardPlayer.cpp:76
 #, kde-format
@@ -161,7 +162,7 @@ msgstr "KBlocks"
 #: main.cpp:411
 #, kde-format
 msgid "A falling blocks game by KDE"
-msgstr "KDE krītošu gabaliņu spēle"
+msgstr "KDE krītošo bloku spēle"
 
 #: main.cpp:413
 #, kde-format
@@ -196,7 +197,7 @@ msgstr "Zhongjie Cai"
 #: main.cpp:418
 #, kde-format
 msgid "New design of KBlocks for AI and tetris research platform"
-msgstr "Jauns „KBlocks“ dizains MI spēlēm un tetra izpētes platformai"
+msgstr "Jauns „KBlocks“ dizains MI un „Tetris“ izpētes platformai"
 
 #: main.cpp:419
 #, kde-format
@@ -225,7 +226,7 @@ msgid ""
 "Setup the configuration file for tetris researcher mode. Not for desktop "
 "users."
 msgstr ""
-"Iestatīt konfigurācijas datni tetra izpētes režīmam. Nav paredzēts "
+"Iestatīt konfigurācijas datni „Tetris“ izpētes režīmam. Nav paredzēts "
 "darbvirsmas lietotājiem."
 
 #~ msgid "Theme"
