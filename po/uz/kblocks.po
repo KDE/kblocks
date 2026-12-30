@@ -191,7 +191,7 @@ msgstr "Zhongjie Cai"
 #: main.cpp:418
 #, kde-format
 msgid "New design of KBlocks for AI and tetris research platform"
-msgstr "SI va tetris tadqiqot platformasi uçun KBlocksʼning yangi dizayni"
+msgstr "SI va tetris tadqiqot platformasi uçun KBlocksning yangi dizayni"
 
 #: main.cpp:419
 #, kde-format
